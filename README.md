@@ -10,8 +10,12 @@ A personal compilation of notes, study guides, and reference materials for machi
 Machine-Learning-Notes/
 ├── ML_Fundamentals/
 ├── Probability/
-└── System_Design/
-    └── Recommendation_System/
+└── ML System Design/
+    ├── Old Notes/
+    ├── Recommendation System/
+    │   └── Resources/
+    └── Harmful Content Detection/
+        └── Scanned Pages/
 ```
 
 ---
@@ -29,19 +33,39 @@ Machine-Learning-Notes/
 - `Probability_Problems_1.pdf` — Probability problems and solutions
 - `Probability_Problems_1_Typeset.pdf` — Clean typeset version with worked, verified solutions
 
-### System_Design/
+### ML System Design/
+
+#### ML System Design/Old Notes/
 - `Video_Recommendation_System_Design.pdf` — Full video recommendation system design
 - `LinkedIn_Feed_System_Design.pdf` — LinkedIn feed ranking system design
 
-#### System_Design/Recommendation_System/
+#### ML System Design/Recommendation System/
 | File | Description |
 |------|-------------|
-| `Video_Recommendation.pdf` | End-to-end video recommendation system design notes (32 pages) |
-| `Section_4.5_Heavy_Ranker.pdf` | Deep dive into the heavy ranking stage |
-| `Section_5_Evaluation_Study_Guide.pdf` | Evaluation metrics and study guide |
-| `Section_6_Serving_and_Monolith.pdf` | Serving infrastructure and monolith architecture |
-| `Meta_Reels_RecSys_Feedback_Adaptation.pdf` | Meta engineering blog — Reels RecSys feedback adaptation |
-| `Meta_Instagram_Explore_RecSys_Scaling.pdf` | Meta engineering blog — Instagram Explore scaling |
+| `Section1_2_Requirements_and_ML_Framing.pdf` | Requirements clarification and ML problem framing |
+| `Section3_Data_Preparation.pdf` | Data preparation for the recommendation pipeline |
+| `Section4_Model_Development.pdf` | Model development notes |
+| `Section4.5_Heavy_Ranker.pdf` | Deep dive into the heavy ranking stage |
+| `Section5_Evaluation.pdf` | Evaluation metrics and study guide |
+| `Section6_Serving.pdf` | Serving infrastructure |
+| `Section8_Deep_Dives.pdf` | Additional deep-dive topics |
+
+#### ML System Design/Recommendation System/Resources/
+| File | Description |
+|------|-------------|
+| `Video_Recommendation_Alex_Xu.pdf` | Alex Xu's video recommendation system design writeup |
+| `hellointerview-learn-ml-system-design-problem-breakdowns-video-recommendations.pdf` | Hello Interview video recommendations breakdown |
+| `Scaling the Instagram Explore recommendations system - Engineering at Meta.pdf` | Meta engineering blog — Instagram Explore scaling |
+| `Adapting the Facebook Reels RecSys AI Model Based on User Feedback - Engineering at Meta.pdf` | Meta engineering blog — Reels RecSys feedback adaptation |
+| `Sections 1 to 4.4 Hand Notes.pdf` | Handwritten notes covering sections 1–4.4 |
+| `Sections 3 Hand Notes.pdf` | Handwritten notes for section 3 |
+| `Sections 4 Hand Notes.pdf` | Handwritten notes for section 4 |
+
+#### ML System Design/Harmful Content Detection/
+- `Harmful_Content_Detection_Alex_Xu.pdf` — Alex Xu's harmful content detection system design writeup
+- `Modeling.pdf` — Hello Interview modeling section notes
+- `IMG_2833.heic`, `IMG_2834.HEIC`, `IMG_2835.heic` — Whiteboard/handwritten photos
+- `Scanned Pages/` — 23 scanned pages of harmful content detection reference material
 
 ---
 

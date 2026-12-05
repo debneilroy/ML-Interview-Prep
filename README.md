@@ -11,6 +11,7 @@ Machine-Learning-Notes/
 ├── ML_Fundamentals/
 ├── Probability/
 └── ML System Design/
+    ├── Deep Dives/
     ├── Old Notes/
     ├── Recommendation System/
     │   └── Resources/
@@ -34,6 +35,12 @@ Machine-Learning-Notes/
 - `Probability_Problems_1_Typeset.pdf` — Clean typeset version with worked, verified solutions
 
 ### ML System Design/
+
+#### ML System Design/Deep Dives/
+| File | Description |
+|------|-------------|
+| `ML System Design Deep Dives - Complete (screen edition).pdf` | Full book: 43 deep-dive chapters on the concepts interviewers press on, plus case-study index, reading paths, cheat sheets, glossary and bibliography |
+| `ML System Design Deep Dives - Complete (print edition, double-sided).pdf` | Same book laid out for double-sided binder printing |
 
 #### ML System Design/Old Notes/
 - `Video_Recommendation_System_Design.pdf` — Full video recommendation system design
